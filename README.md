@@ -36,8 +36,8 @@ Bu yöntem, hem AI entegrasyonu gereksinimini karşılar hem de ücretsiz API'le
 Depoyu Klonla:
 
 Bash
-git clone https://github.com/viranora/AIGunlukAsistanim.git
-cd AIGunlukAsistanim
+git clone https://github.com/viranora/moodTrackerAI.git
+cd moodTrackerAI
 
 Bağımlılıkları Yükle:
 
