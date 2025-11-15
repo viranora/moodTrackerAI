@@ -1,0 +1,19 @@
+# Dependency directories
+node_modules/
+
+# .env file
+.env
+
+# Android build outputs
+/android/app/build/
+/android/build/
+/android/.gradle/
+
+# iOS build outputs
+/ios/build/
+/ios/Pods/
+
+# React Native cache
+.project.json
+.buckconfig
+*.log
