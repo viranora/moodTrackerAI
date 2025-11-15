@@ -1,5 +1,7 @@
+
 # Dependency directories
 node_modules/
+vendor/bundle/
 
 # .env file
 .env
@@ -17,3 +19,4 @@ node_modules/
 .project.json
 .buckconfig
 *.log
+
