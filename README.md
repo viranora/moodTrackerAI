@@ -67,3 +67,5 @@ npx react-native run-ios
 🔌 Offline Çalışma
 Uygulama, internet bağlantısı olmadığında "Geçmiş" ekranında daha önce analiz edilmiş girdileri görüntüleyebilir. Bu veriler, cihazın lokal depolamasında (AsyncStorage) saklanmaktadır.
 
+..sema
+
